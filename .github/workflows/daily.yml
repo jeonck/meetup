@@ -1,8 +1,8 @@
 name: Daily meetup post
 
 on:
-  schedule:
-    - cron: "0 22 * * *" # KST 07:00 (예: KST 07:00)
+  # schedule:
+    # - cron: "0 22 * * *" # KST 07:00 (예: KST 07:00)
   workflow_dispatch:
   push: # input/ 저장(커밋) 시 즉시 생성+배포(후킹), 사이트 파일 변경 시 배포
     branches: [main]
